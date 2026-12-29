@@ -17,7 +17,7 @@ platforms:
     tty: false
     command: "/sbin/init"
     # https://github.com/ansible/molecule/issues/4140
-    systemd: true
+    systemd: "true"
     volumes:
       - "/sys/fs/cgroup:/sys/fs/cgroup:ro"
 
@@ -26,7 +26,7 @@ platforms:
     pre_build_image: true
     tty: false
     command: "/sbin/init"
-    systemd: true
+    systemd: "true"
     volumes:
       - "/sys/fs/cgroup:/sys/fs/cgroup:ro"
 
@@ -35,7 +35,7 @@ platforms:
     pre_build_image: true
     tty: false
     command: "/sbin/init"
-    systemd: true
+    systemd: "true"
     volumes:
       - "/sys/fs/cgroup:/sys/fs/cgroup:ro"
 provisioner:
